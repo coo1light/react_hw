@@ -1,0 +1,34 @@
+h1 {
+     text-align: center;
+}
+
+.not-home-container {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.counter-box {
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.counter-btn {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.success-message {
+  color: green;
+  font-weight: bold;
+  margin-top: 1rem;
+}
